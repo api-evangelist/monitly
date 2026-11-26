@@ -64,9 +64,9 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Monitly provides a live data platform aggregating millions of official statistics and economic indicators from sources like Eurostat. Users can browse datasets, create custom dashboards, receive updates, and integrate data via a unified JSON API. The service offers AI‑assisted dataset selection, chart generation, and collaboration tools for individuals, teams, and organizations.
+Monitly provides a live data platform aggregating millions of official statistics and economic indicators from sources like Eurostat. Users can browse datasets, create custom dashboards, receive real‑time updates, and integrate data via a unified JSON API. The service offers AI‑assisted dataset selection, chart generation, and collaboration tools for individuals, teams, and organizations, enabling data‑driven decision making across public and private sectors.
 
-**Areas:** Company · Data · Statistics · Dashboards
+**Areas:** Data · Statistics · Dashboards · Data Platform · Dashboard · API · Market Research
 
 ## Monitly on APIs.io
 
@@ -81,6 +81,18 @@ Everything profiled for Monitly is published on APIs.io rather than in this repo
 ### Published properties
 
 Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### MCP servers (1)
+
+Model Context Protocol servers that expose the API to agents.
+
+- [monitly-mcp.yml](https://apis.io/servers/monitly/monitly-mcp-yml/)
+
+#### Agentic access (1)
+
+Which operations an agent can call, which act, and which need a human in the loop.
+
+- [Monitly Agentic Access](https://apis.io/agentic-access/monitly/monitly-agentic-access/)
 
 #### JSON Schema (6)
 
@@ -105,18 +117,26 @@ Spectral rulesets for the provider's contracts.
 
 - [Monitly API Rules](https://apis.io/rules/monitly/monitly-rules/)
 
-#### Security (2)
+#### Security (3)
 
 Authentication, trust centre, and vulnerability disclosure.
 
+- [Monitly Authentication](https://apis.io/security/monitly/monitly-authentication/)
 - [Monitly Domain Security](https://apis.io/security/monitly/monitly-domain-security/)
 - [Monitly Vulnerability Disclosure](https://apis.io/security/monitly/monitly-vulnerability-disclosure/)
 
-#### Plans and pricing (1)
+#### Plans and pricing (2)
 
 Published plans, tiers and prices.
 
 - [Monitly Plans Pricing](https://apis.io/plans/monitly/monitly-plans-pricing/)
+- [Monitly Price Estimates](https://apis.io/plans/monitly/monitly-price-estimates/)
+
+#### FinOps (1)
+
+What the API costs to run, by operation.
+
+- [Monitly Finops](https://apis.io/finops/monitly/monitly-finops/)
 
 ## Where to find this API
 
